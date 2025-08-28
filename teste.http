@@ -1,0 +1,19 @@
+POST http://localhost/diego/api_noite.php
+Content-Type: application/json
+
+    {
+    "nome": "João victor",
+    "email": "jo.p7799@example.com",
+    "senha": "senha123",
+    "telefone": "8923456789",
+    "endereco": "Rua A, 123",
+    "estado": "SP",
+    "data_nascimento": "1990-01-01"
+}   
+
+### 
+GET  http://localhost/diego/api_noite.php
+###
+GET  http://localhost/diego/api_noite.php?id=1
+###
+DELETE  http://localhost/diego/api_noite.php?id=1
